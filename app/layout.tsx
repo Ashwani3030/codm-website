@@ -5,11 +5,9 @@ import "./globals.css";
 import { ThemeProvider } from "../context/ThemeContext";
 import ScrollReset from "../components/ScrollReset";
 import PageLoader from "../components/PageLoader";
-
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import CookieConsent from "../components/CookieConsent";
-
 
 const SITE_TITLE = "CODM Software Limited | Top Salesforce Partner";
 
@@ -20,7 +18,7 @@ export const metadata: Metadata = {
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
 
-  metadataBase: new URL("https://codm-frontend.vercel.app"),
+  metadataBase: new URL("https://codmsoftware.co.uk"),
 
   icons: {
     icon: "/favicon.ico",
@@ -30,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    url: "https://codm-frontend.vercel.app/",
+    url: "https://codmsoftware.co.uk/",
     siteName: "CODM Software Limited",
     type: "website",
   },
@@ -65,6 +63,8 @@ export default function RootLayout({
           {children}
 
           <Footer />
+
+          <CookieConsent />
         </ThemeProvider>
       </body>
     </html>
