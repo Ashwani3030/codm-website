@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import "./globals.css";
 
 type Preferences = {
   necessary: true;
