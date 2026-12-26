@@ -8,6 +8,8 @@ import PageLoader from "../components/PageLoader";
 
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import CookieConsent from "../components/CookieConsent";
+
 
 const SITE_TITLE = "CODM Software Limited | Top Salesforce Partner";
 
