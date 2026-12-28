@@ -667,7 +667,7 @@ export default function Hero() {
                     <img
                       src={featuredImageUrl}
                       alt={
-                        hero.featuredImage.node.altText ||
+                        hero.featuredImage?.node?.altText ||
                         hero.title ||
                         "CODM Software Dashboard"
                       }
