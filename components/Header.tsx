@@ -65,8 +65,17 @@ type AnnouncementData = {
   announcementButtonUrl: string;
 };
 
-const WORDPRESS_GRAPHQL_URL =
-  "https://codmsoftware.co.uk/cms/graphql/";
+const WORDPRESS_BASE_URL = "https://codmsoftware.co.uk/cms";
+const OLD_WORDPRESS_HOST = "https://lightyellow-echidna-411021.hostingersite.com";
+const WORDPRESS_GRAPHQL_URL = `${WORDPRESS_BASE_URL}/graphql/`;
+
+/* WordPress may still return media URLs using the old temporary Hostinger
+   domain. Redirect those media URLs to the live WordPress /cms installation. */
+function normalizeWordPressUrl(url?: string | null): string {
+  if (!url) return "";
+
+  return url.replace(OLD_WORDPRESS_HOST, WORDPRESS_BASE_URL);
+}
 
 function parseLink(value: string = "") {
   if (!value) {
@@ -352,7 +361,11 @@ export default function Header() {
         }
 
         if (mounted) {
-          setHeader(headerData);
+          setHeader({
+            ...headerData,
+            mainLogoLight: normalizeWordPressUrl(headerData.mainLogoLight),
+            mainLogoDark: normalizeWordPressUrl(headerData.mainLogoDark),
+          });
         }
 
         try {
