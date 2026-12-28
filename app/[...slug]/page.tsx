@@ -138,10 +138,10 @@ const PAGES_WITH_CTA = [
 ========================================================= */
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 const WORDPRESS_ORIGIN =
-  "https://lightyellow-echidna-411021.hostingersite.com";
+  "https://codmsoftware.co.uk/cms";
 
 /* =========================================================
    WORDPRESS PAGE TYPE
