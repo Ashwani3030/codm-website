@@ -1,0 +1,21 @@
+CODM WEBSITE - URL UPDATE AND SECURITY AUDIT NOTES
+
+URL updates:
+- Replaced old Hostinger WordPress GraphQL, REST API, and uploads URLs with:
+  https://codmsoftware.co.uk/cms
+- Updated production frontend/canonical URL references from the Vercel preview domain to:
+  https://codmsoftware.co.uk
+- Updated the SEO social-image host allowlist to codmsoftware.co.uk and /cms/wp-content/uploads/.
+- The old Hostinger hostname remains only in the three intentional compatibility normalizers in Header.tsx, Hero.tsx, and Footer.tsx. These convert any legacy WordPress media URL returned by WordPress to the new /cms URL.
+
+Security audit:
+- Not yet marked fixed. The uploaded package-lock.json root dependency declarations do not match package.json.
+- I attempted npm install --package-lock-only, but package registry access was unavailable in this environment (DNS EAI_AGAIN).
+- npm audit also could not reach registry.npmjs.org, so the exact vulnerability report could not be retrieved. No speculative or force upgrades were applied.
+
+After extracting this ZIP on a computer with npm registry access, from the project root run:
+  npm install --package-lock-only
+  npm audit
+  npm audit fix --dry-run
+
+Share the npm audit output before applying fixes. Do not run npm audit fix --force.

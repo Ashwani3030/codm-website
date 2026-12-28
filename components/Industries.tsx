@@ -30,7 +30,7 @@ type Industry = {
 };
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /** Time (ms) between automatic industry changes. 7000 = 7 seconds. */
 const AUTO_ROTATE_MS = 7000;

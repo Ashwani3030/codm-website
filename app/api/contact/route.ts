@@ -8,7 +8,7 @@ import { NextRequest, NextResponse } from "next/server";
    ========================================================= */
 
 const WORDPRESS_ENQUIRY_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/wp-json/codm/v1/expert-enquiry";
+  "https://codmsoftware.co.uk/cms/wp-json/codm/v1/expert-enquiry";
 
 export async function POST(request: NextRequest) {
   try {

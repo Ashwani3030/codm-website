@@ -11,7 +11,7 @@ import Link from "next/link";
  */
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 type SuccessCtaFields = {
   heading: string | null;

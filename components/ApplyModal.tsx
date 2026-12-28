@@ -11,7 +11,7 @@ import { createPortal } from "react-dom";
  */
 
 const APPLY_ENDPOINT =
-  "https://lightyellow-echidna-411021.hostingersite.com/wp-json/codm/v1/apply";
+  "https://codmsoftware.co.uk/cms/wp-json/codm/v1/apply";
 const MAX_FILE_BYTES = 5 * 1024 * 1024;
 
 export type ApplyFormSettings = {

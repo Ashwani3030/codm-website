@@ -26,7 +26,7 @@ export type MegaMenuLink = {
   url: string;
 };
 
-export const BASE_URL = "https://codm-frontend.vercel.app";
+export const BASE_URL = "https://codmsoftware.co.uk";
 
 const URLS: Record<string, string> = {
   // Salesforce CRM

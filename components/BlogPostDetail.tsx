@@ -7,12 +7,12 @@ import CopyCodeButton from "@/components/CopyCodeButton";
    BLOG DETAIL SETTINGS
    ========================================================= */
 
-const SITE_URL = "https://codm-frontend.vercel.app";
+const SITE_URL = "https://codmsoftware.co.uk";
 
 const YOUTUBE_URL = "https://www.youtube.com/";
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /* Frontend route of a single blog post. Related / Previous / Next
    links are built as BLOG_BASE_PATH + "/" + slug.

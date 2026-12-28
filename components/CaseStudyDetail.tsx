@@ -11,10 +11,10 @@ import CopyCodeButton from "@/components/CopyCodeButton";
    WPGraphQL type instead of "posts".
    ========================================================= */
 
-const SITE_URL = "https://codm-frontend.vercel.app";
+const SITE_URL = "https://codmsoftware.co.uk";
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /* Frontend route of a single case study. Matches the "case-studies"
    rewrite slug set on the Case Study post type in WordPress. */

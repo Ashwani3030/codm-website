@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 const WP_ENDPOINT =
-  "https://lightyellow-echidna-411021.hostingersite.com/wp-json/codm/v1/guide-request";
+  "https://codmsoftware.co.uk/cms/wp-json/codm/v1/guide-request";
 
 export async function POST(req: Request) {
   const body = await req.json();

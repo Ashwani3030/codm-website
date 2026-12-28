@@ -25,7 +25,7 @@ type StoryData = {
 };
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /* =========================================================
    ICONS
@@ -37,7 +37,7 @@ const WORDPRESS_GRAPHQL_URL =
 function SalesforceIcon() {
   return (
     <img
-      src="https://lightyellow-echidna-411021.hostingersite.com/wp-content/uploads/2026/08/image-257.png"
+      src="https://codmsoftware.co.uk/cms/wp-content/uploads/2026/08/image-257.png"
       alt="Salesforce"
       width={56}
       height={56}

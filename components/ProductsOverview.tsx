@@ -2,7 +2,7 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 type TechnologyCard = {
   id: string;
@@ -141,7 +141,7 @@ async function getTechnologyCards(): Promise<TechnologyCard[]> {
 function SalesforceIcon() {
   return (
     <img
-      src="https://lightyellow-echidna-411021.hostingersite.com/wp-content/uploads/2026/08/image-257.png"
+      src="https://codmsoftware.co.uk/cms/wp-content/uploads/2026/08/image-257.png"
       alt="Salesforce"
       width={45}
       height={45}

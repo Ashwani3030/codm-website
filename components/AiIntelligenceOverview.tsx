@@ -11,7 +11,7 @@ import SectionHeading from "@/components/SectionHeading";
  */
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 type AiCard = {
   id: string;

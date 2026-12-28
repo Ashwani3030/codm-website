@@ -3,7 +3,7 @@ import sharp from "sharp";
 
 export const runtime = "nodejs";
 
-const ALLOWED_HOST = "lightyellow-echidna-411021.hostingersite.com";
+const ALLOWED_HOST = "codmsoftware.co.uk";
 const MAX_INPUT_SIZE = 40 * 1024 * 1024;
 const MAX_OUTPUT_SIZE = 580 * 1024;
 
@@ -24,7 +24,7 @@ export async function GET(request: Request) {
     if (
       imageUrl.protocol !== "https:" ||
       imageUrl.hostname !== ALLOWED_HOST ||
-      !imageUrl.pathname.startsWith("/wp-content/uploads/") ||
+      !imageUrl.pathname.startsWith("/cms/wp-content/uploads/") ||
       !/\.(webp|gif)$/i.test(imageUrl.pathname)
     ) {
       return new Response("Invalid image URL", {

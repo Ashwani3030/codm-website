@@ -15,7 +15,7 @@ import { useEffect, useState, type FormEvent } from "react";
    ========================================================= */
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /* Salesforce picklist values are limited to 255 characters */
 const SF_PICKLIST_MAX = 255;

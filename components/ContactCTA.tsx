@@ -19,7 +19,7 @@ type ContactCTAData = {
 };
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /*
  * Reads the site's current light/dark mode and follows the toggle.

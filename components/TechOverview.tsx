@@ -17,7 +17,7 @@ import SectionHeading from "@/components/SectionHeading";
  */
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /* Built-in heading, used for any field left empty in WordPress */
 const DEFAULT_HEADING = {

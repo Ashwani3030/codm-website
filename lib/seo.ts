@@ -3,11 +3,11 @@ import type { Metadata } from "next";
 
 const FRONTEND_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://codm-frontend.vercel.app"
+  "https://codmsoftware.co.uk"
 ).replace(/\/+$/, "");
 
 const WORDPRESS_HOST =
-  "lightyellow-echidna-411021.hostingersite.com";
+  "codmsoftware.co.uk";
 
 const DEFAULT_IMAGE = "/og-image.jpg";
 
@@ -44,7 +44,7 @@ function getSocialImageUrl(
 if (
   imageUrl.protocol === "https:" &&
   imageUrl.hostname === WORDPRESS_HOST &&
-  imageUrl.pathname.startsWith("/wp-content/uploads/") &&
+  imageUrl.pathname.startsWith("/cms/wp-content/uploads/") &&
   /\.(webp|gif)$/i.test(imageUrl.pathname)
 ) {
       const apiUrl = new URL(
@@ -161,7 +161,7 @@ export async function getWordPressSEO(
 
   const WORDPRESS_GRAPHQL_URL =
     process.env.WORDPRESS_GRAPHQL_URL ||
-    "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+    "https://codmsoftware.co.uk/cms/graphql/";
 
   try {
     const response = await fetch(

@@ -18,7 +18,7 @@ import { Reveal } from "@/components/Reveal";
    ========================================================= */
 
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 type Office = {
   id: string;

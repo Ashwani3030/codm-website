@@ -5,7 +5,7 @@ import SectionHeading from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
 
 const GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 type CareerValue = {
   databaseId: number;
