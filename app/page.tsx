@@ -45,7 +45,7 @@ type HomepageSettingsResponse = {
 };
 
 const WORDPRESS_GRAPHQL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql";
 
 /* Sections have different props (e.g. LatestBlogs takes "limit"),
    so the registry is loosely typed. */
