@@ -80,7 +80,7 @@ const FALLBACK_SECTIONS: HomepageSection[] = [
 
 async function getHomepageSettings(): Promise<HomepageSection[]> {
   try {
-    const response = await fetch(WORDPRESS_GRAPHQL, {
+    const response = await fetch(WORDPRESS_GRAPHQL_URL, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
