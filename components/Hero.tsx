@@ -39,9 +39,8 @@ type HeroData = {
     } | null;
   } | null;
 };
-
 const WORDPRESS_GRAPHQL_URL =
-  "https://lightyellow-echidna-411021.hostingersite.com/graphql/";
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /* Space taken by the fixed announcement bar + header (px). The hero video
    is sized so that, scrolled into view, it fits completely in the part of
