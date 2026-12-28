@@ -28,8 +28,17 @@ type FooterData = {
   copyright: string;
 };
 
-const WORDPRESS_GRAPHQL_URL =
-  "https://codmsoftware.co.uk/cms/graphql/";
+const WORDPRESS_BASE_URL = "https://codmsoftware.co.uk/cms";
+const OLD_WORDPRESS_HOST = "https://lightyellow-echidna-411021.hostingersite.com";
+const WORDPRESS_GRAPHQL_URL = `${WORDPRESS_BASE_URL}/graphql/`;
+
+/* WordPress may still return media URLs using the old temporary Hostinger
+   domain. Redirect those URLs to the live WordPress /cms installation. */
+function normalizeWordPressUrl(url?: string | null): string {
+  if (!url) return "";
+
+  return url.replace(OLD_WORDPRESS_HOST, WORDPRESS_BASE_URL);
+}
 
 function FooterAccordion({
   id,
@@ -140,7 +149,18 @@ export default function Footer() {
         const data = result?.data?.codmFooters?.nodes?.[0];
 
         if (data && !cancelled) {
-          setFooter(data);
+          setFooter({
+            ...data,
+            mainLogo: normalizeWordPressUrl(data.mainLogo),
+            leftLogo1: normalizeWordPressUrl(data.leftLogo1),
+            leftLogo2: normalizeWordPressUrl(data.leftLogo2),
+            leftLogo3: normalizeWordPressUrl(data.leftLogo3),
+            leftLogo4: normalizeWordPressUrl(data.leftLogo4),
+            certificationLogo1: normalizeWordPressUrl(data.certificationLogo1),
+            certificationLogo2: normalizeWordPressUrl(data.certificationLogo2),
+            certificationLogo3: normalizeWordPressUrl(data.certificationLogo3),
+            certificationLogo4: normalizeWordPressUrl(data.certificationLogo4),
+          });
         }
 
       } catch (error) {
