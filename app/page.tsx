@@ -44,8 +44,8 @@ type HomepageSettingsResponse = {
   };
 };
 
-const WORDPRESS_GRAPHQL =
-  "https://codmsoftware.co.uk/cms/graphql";
+const WORDPRESS_GRAPHQL_URL =
+  "https://codmsoftware.co.uk/cms/graphql/";
 
 /* Sections have different props (e.g. LatestBlogs takes "limit"),
    so the registry is loosely typed. */
