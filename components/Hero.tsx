@@ -39,8 +39,20 @@ type HeroData = {
     } | null;
   } | null;
 };
-const WORDPRESS_GRAPHQL_URL =
-  "https://codmsoftware.co.uk/cms/graphql/";
+
+const WORDPRESS_BASE_URL = "https://codmsoftware.co.uk/cms";
+const OLD_WORDPRESS_HOST = "https://lightyellow-echidna-411021.hostingersite.com";
+const WORDPRESS_GRAPHQL_URL = `${WORDPRESS_BASE_URL}/graphql/`;
+
+/**
+ * WordPress may still return absolute media URLs using the old temporary
+ * Hostinger domain. Point those URLs to the live /cms installation instead.
+ */
+function normalizeWordPressUrl(url?: string | null): string {
+  if (!url) return "";
+
+  return url.replace(OLD_WORDPRESS_HOST, WORDPRESS_BASE_URL);
+}
 
 /* Space taken by the fixed announcement bar + header (px). The hero video
    is sized so that, scrolled into view, it fits completely in the part of
@@ -287,10 +299,14 @@ export default function Hero() {
      If no dark image is uploaded in WordPress, the normal one is used. */
   const logos = (hero.heroLogos ?? [])
     .map((logo) => ({
-      light: logo?.light || "",
-      dark: logo?.dark || "",
+      light: normalizeWordPressUrl(logo?.light),
+      dark: normalizeWordPressUrl(logo?.dark),
     }))
     .filter((logo) => Boolean(logo.light || logo.dark));
+
+  const featuredImageUrl = normalizeWordPressUrl(
+    hero.featuredImage?.node?.sourceUrl
+  );
 
   /* The frame is exactly as wide as the video can be while still fitting the
      visible screen height, and has the video's own shape, so the whole
@@ -563,7 +579,7 @@ export default function Hero() {
         {/* END REVEAL WRAPPER */}
 
         {/* HERO MEDIA */}
-        {(hero.videoUrl || hero.featuredImage?.node?.sourceUrl) && (
+        {(hero.videoUrl || featuredImageUrl) && (
           <div
             ref={heroMediaRef as Ref<HTMLDivElement>}
             className="
@@ -643,13 +659,13 @@ export default function Hero() {
                     loop
                     playsInline
                     preload="auto"
-                    poster={hero.featuredImage?.node?.sourceUrl || undefined}
+                    poster={featuredImageUrl || undefined}
                     aria-label={hero.title || "CODM Hero Video"}
                   />
                 ) : (
-                  hero.featuredImage?.node?.sourceUrl && (
+                  featuredImageUrl && (
                     <img
-                      src={hero.featuredImage.node.sourceUrl}
+                      src={featuredImageUrl}
                       alt={
                         hero.featuredImage.node.altText ||
                         hero.title ||
